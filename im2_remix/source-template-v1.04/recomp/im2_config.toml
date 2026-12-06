@@ -1,0 +1,25 @@
+# v1.00 — Iron Man 2 (USA) retail CRT (setjmp/longjmp) and exact switch table override.
+#
+# CRT:
+# - 0x827D0540 = setjmp (leaf assembly, saves f14-f31, r14-r31, v14-v31, cr, lr to [r3])
+# - 0x827CC760 = longjmp (checks [r3+312], restores from [r7])
+#
+# EH:
+# - All 54 handler-bearing .pdata records use __imp____C_specific_handler (0x8283EDA4),
+#   which ReXGlue phase_scan.cpp recognizes natively. Zero C++ EH (0x19930522) records exist.
+setjmp_address = 0x827D0540
+longjmp_address = 0x827CC760
+
+# sub_82427FB0 (bctr at 0x82428008): mr r31,r4; cmplwi cr6,r4,18; bgt cr6,0x8242846c.
+# Automatic detector could not link the r4 compare to the r31 index and read 5 trailing
+# zero halfwords after the 19-entry u16 table at 0x82141C30, emitting 24 cases instead of 19.
+[[switch_tables]]
+address = 0x82428008
+register = 31
+labels = [
+  0x8242800C, 0x8242802C, 0x82428058, 0x82428070,
+  0x824280D4, 0x82428104, 0x82428140, 0x824281E0,
+  0x82428264, 0x824282C4, 0x82428324, 0x82428358,
+  0x8242839C, 0x824283C8, 0x824283F0, 0x82428418,
+  0x8242844C, 0x824281D0, 0x824281E0,
+]

@@ -1,0 +1,25 @@
+# v1.02 — Build the locally regenerated title with the installed ReXGlue SDK.
+cmake_minimum_required(VERSION 3.25)
+project(im2 LANGUAGES CXX)
+
+set(CMAKE_CXX_STANDARD 23)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+find_package(rexglue 0.13.0 REQUIRED CONFIG)
+
+rexglue_project(im2 OUTPUT_DIR generated/default)
+add_executable(im2 src/main.cpp src/shutdown_guard.cpp)
+rexglue_setup_target(im2)
+
+option(IM2_SWAPIN "Enable the reviewed integer overrides" OFF)
+option(IM2_SWAPIN_FLOAT "Enable the reviewed floating-point overrides" OFF)
+set(IM2_SWAPIN_FILE "" CACHE FILEPATH "Reviewed integer override source")
+set(IM2_SWAPIN_FLOAT_FILE "" CACHE FILEPATH "Reviewed floating-point override source")
+if(IM2_SWAPIN_FLOAT AND NOT IM2_SWAPIN)
+    message(FATAL_ERROR "IM2_SWAPIN_FLOAT requires IM2_SWAPIN")
+endif()
+if(IM2_SWAPIN)
+    target_sources(im2_recompiled PRIVATE "${IM2_SWAPIN_FILE}")
+endif()
+if(IM2_SWAPIN_FLOAT)
+    target_sources(im2_recompiled PRIVATE "${IM2_SWAPIN_FLOAT_FILE}")
+endif()

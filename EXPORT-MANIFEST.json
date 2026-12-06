@@ -1,0 +1,226 @@
+{
+  "files": [
+    {
+      "bytes": 1791,
+      "mode": "0644",
+      "path": "LICENSE",
+      "sha256": "cb29515f05923fa14ead98dde88df1570fe0d91372829bd01f0c4d19361ef51c"
+    },
+    {
+      "bytes": 375,
+      "mode": "0644",
+      "path": "NOTICE",
+      "sha256": "8b3df45f6475219dfac2b8bcf9549f2669b580123afb0a59d2d1330fe75841f9"
+    },
+    {
+      "bytes": 1559,
+      "mode": "0644",
+      "path": "README.md",
+      "sha256": "b4216ee063e7ba09c5ce31fd390d90b859d60abdae3a3d78dd6800437d0512d3"
+    },
+    {
+      "bytes": 4102,
+      "mode": "0644",
+      "path": "cmake/toolchain-jammy-x86-64-v2_v1_03.cmake",
+      "sha256": "298bfd5c59b9312df6830e2b0a270c14bd2e4e6ec53f764a87adaa64014adc62"
+    },
+    {
+      "bytes": 2315,
+      "mode": "0644",
+      "path": "common/BUILD-JAMMY-v1.05.md",
+      "sha256": "4a3bdcd8529d7215dd45a3cc7bbce1e89456043fc88e7df13befea744a3fc91d"
+    },
+    {
+      "bytes": 50184,
+      "mode": "0644",
+      "path": "common/LLVM-RUNTIMES-LICENSE-v1.00.txt",
+      "sha256": "fe5cb7d8100fc40b5a8d9200af4f9d188ac239ca9157e8e0444bb4f781399282"
+    },
+    {
+      "bytes": 713,
+      "mode": "0644",
+      "path": "common/SUPPORTED-DISCS-v1.02.json",
+      "sha256": "a0280d6041971ab35c7596e511e0ce5b00e1bcf05a71f150e9b32a60a77b3b7f"
+    },
+    {
+      "bytes": 332947,
+      "mode": "0644",
+      "path": "common/THIRD-PARTY-NOTICES-v1.05.md",
+      "sha256": "27f23a5df70a4c87110a6badeb80880a0632656c5c2c7e55a9ad79ee2030145e"
+    },
+    {
+      "bytes": 8268,
+      "mode": "0755",
+      "path": "common/bootstrap_sdk_v1_08.sh",
+      "sha256": "c8675c20bac8a7789d6fdd57e1b520d320231765ca0cf8cfa9ead3bc207d4ab9"
+    },
+    {
+      "bytes": 9963,
+      "mode": "0755",
+      "path": "common/extract_owned_disc_v1_02.py",
+      "sha256": "c1e3fdb88638726d32b353748fb967fc2da5c68eeb00367c4fae617c38dadb57"
+    },
+    {
+      "bytes": 1609,
+      "mode": "0644",
+      "path": "common/ffmpeg-lgpl-v1.00/source-manifest-v1.02.json",
+      "sha256": "7634ef018112424773cf407b6cb6088f6c0dd5f9eded701cc1752d5164ebcdf6"
+    },
+    {
+      "bytes": 7990,
+      "mode": "0755",
+      "path": "common/install_owned_disc_v1_09.sh",
+      "sha256": "6e63ce4e31fee1754a81f80c47969764e7254a7e5ef718992631d2cadd0f978c"
+    },
+    {
+      "bytes": 26430,
+      "mode": "0644",
+      "path": "common/libmspack-lgpl-v1.00/COPYING.LIB-v1.00.txt",
+      "sha256": "a190dc9c8043755d90f8b0a75fa66b9e42d4af4c980bf5ddc633f0124db3cee7"
+    },
+    {
+      "bytes": 1193,
+      "mode": "0644",
+      "path": "common/libmspack-lgpl-v1.00/source-manifest-v1.01.json",
+      "sha256": "94fae1951dace12c4c1272d7029873aa4312c2aef7e8e7cdfd39bdf472b76ddf"
+    },
+    {
+      "bytes": 363,
+      "mode": "0644",
+      "path": "common/runtime-files-v1.00.txt",
+      "sha256": "fd5c8b8d4e04f0014a84bc63d3aab666e85eb52f908b5a3345b25b011620187f"
+    },
+    {
+      "bytes": 7555,
+      "mode": "0644",
+      "path": "common/sdk-source-manifest-v1.02.json",
+      "sha256": "4a3dd82f5a54a242a068c57c18d207629569b17e32540ef3736b0a30c2a49444"
+    },
+    {
+      "bytes": 278,
+      "mode": "0755",
+      "path": "im2_remix/installer/install_v1_10.sh",
+      "sha256": "649de7660c6bf4b59e9fbce2c6b47d8f5583023458de2309a8c13d702b28b399"
+    },
+    {
+      "bytes": 729,
+      "mode": "0644",
+      "path": "im2_remix/installer/override-sha256-v1.01.txt",
+      "sha256": "7a047eca29af5d78c88b00178a02f11250cb132763cde75b7fbca7d3118e458b"
+    },
+    {
+      "bytes": 238,
+      "mode": "0644",
+      "path": "im2_remix/installer/supported-disc-v1.00.json",
+      "sha256": "d7199d4e32256e6c8a41f3f387710989ab6c3a16b78a069a2abad40b06de17f1"
+    },
+    {
+      "bytes": 985,
+      "mode": "0644",
+      "path": "im2_remix/source-template-v1.04/recomp/CMakeLists.txt",
+      "sha256": "2558fe769dfecf96fe061a2d4aaca28e83f242d3e765e6dfb759dd076c10913e"
+    },
+    {
+      "bytes": 103476,
+      "mode": "0644",
+      "path": "im2_remix/source-template-v1.04/recomp/im2_board_entries.toml",
+      "sha256": "fc42330f3c0333307d8e2ec2be6412ae1322aa40ef3c8640faa128a5deeebe4d"
+    },
+    {
+      "bytes": 1071,
+      "mode": "0644",
+      "path": "im2_remix/source-template-v1.04/recomp/im2_config.toml",
+      "sha256": "024bfecc5cefe5b2aac387fbd47fbb005e566436575a77c54a3b3148ad850120"
+    },
+    {
+      "bytes": 547,
+      "mode": "0644",
+      "path": "im2_remix/source-template-v1.04/recomp/im2_manifest.toml",
+      "sha256": "720907b41eee682993947180270d3c511f2d021647f8069f911010bb25864fa2"
+    },
+    {
+      "bytes": 772,
+      "mode": "0644",
+      "path": "im2_remix/source-template-v1.04/recomp/src/main.cpp",
+      "sha256": "32b9cf9cd2a637dce86245131a48e52dd487d6a91f49a22ded8c841a08b453ef"
+    },
+    {
+      "bytes": 5585,
+      "mode": "0644",
+      "path": "im2_remix/source-template-v1.04/recomp/src/shutdown_guard.cpp",
+      "sha256": "a2990da94bb57e6235e72c09b6999d8fcd784d09d1af4303b98fdde475633526"
+    },
+    {
+      "bytes": 335,
+      "mode": "0644",
+      "path": "im2_remix/source-template-v1.04/recomp/src/shutdown_guard.h",
+      "sha256": "4651fa07e8bef13ec7446a4ec2fb9a2ab44cfe40445bd60c16bb4449c07d10d2"
+    },
+    {
+      "bytes": 1780,
+      "mode": "0644",
+      "path": "override-publish-v1.02/im2/PROVENANCE",
+      "sha256": "c1794f92460d1d240a724919beb186fc0c472442d0370099f3eebfb1e2347e7f"
+    },
+    {
+      "bytes": 1142227,
+      "mode": "0644",
+      "path": "override-publish-v1.02/im2/im2_overrides_float_v1_02.cpp",
+      "sha256": "6dcbd330dd5aa29033d79ddabfab9a5e6c27f2f9a9b7701634d67fa42850d14c"
+    },
+    {
+      "bytes": 646166,
+      "mode": "0644",
+      "path": "override-publish-v1.02/im2/im2_overrides_float_v1_02.json",
+      "sha256": "c6bb82246dd096b1cccebdb0b5c8e7857378714c4a88b968fb7a482a96cb9aba"
+    },
+    {
+      "bytes": 96,
+      "mode": "0644",
+      "path": "override-publish-v1.02/im2/im2_overrides_float_v1_02.sha256",
+      "sha256": "558a1a6ae90e96f14fac2a869ffde63c6f8d45b3d4582a9036673fb0a05ba739"
+    },
+    {
+      "bytes": 13048752,
+      "mode": "0644",
+      "path": "override-publish-v1.02/im2/im2_overrides_v1_04.cpp",
+      "sha256": "68f98dc1b33e57a311927c39cf01a57ae23d6cfe9c2a6d0aa51a8be194a1038e"
+    },
+    {
+      "bytes": 7366784,
+      "mode": "0644",
+      "path": "override-publish-v1.02/im2/im2_overrides_v1_04.json",
+      "sha256": "28d646f6a6f7289113bfaa0365ee771a3e07cf71a72009a2e09aa34f8bdb8acc"
+    },
+    {
+      "bytes": 90,
+      "mode": "0644",
+      "path": "override-publish-v1.02/im2/im2_overrides_v1_04.sha256",
+      "sha256": "b57ac3c92a5f6a9b3a4101b13836761b630595e53432a13fc859ecf6bc1761a0"
+    },
+    {
+      "bytes": 2162,
+      "mode": "0644",
+      "path": "override-publish-v1.02/im2/manifest-v1.02.json",
+      "sha256": "4e20333ee788b164f3b7d7e128913ea6f0d7efae3df81cb9cf595afe017a1818"
+    },
+    {
+      "bytes": 729,
+      "mode": "0644",
+      "path": "override-publish-v1.02/im2/override-sha256-v1.02.txt",
+      "sha256": "7a047eca29af5d78c88b00178a02f11250cb132763cde75b7fbca7d3118e458b"
+    }
+  ],
+  "rewrites": [],
+  "scan": {
+    "binary_files": 0,
+    "exact_line_allows": [],
+    "exception_lines": 0,
+    "status": "clean",
+    "text_files": 35
+  },
+  "source_commit_time": 1796428802,
+  "source_head": "96067d7eeaaca85a59a16cbc53513043a5c25e8a",
+  "toml_sha256": "0b7882ec411928b8fa305326023b5db748e4dff346f9b1bfc5b59e1570e1d2bd",
+  "tool_version": "v1.04"
+}

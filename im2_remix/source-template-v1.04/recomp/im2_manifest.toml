@@ -1,0 +1,15 @@
+# v1.01 -- Portable staged manifest; paths resolve relative to this file.
+# v1.03 — Iron Man 2 (USA) retail XEX, title 53450836 (SE-2102), media 2DF670B9.
+# Pointed game_root and entrypoint.file_path at extracted retail disc (../game).
+# Audited board starts + CRT (setjmp/longjmp) + exact switch override.
+
+[project]
+name = "im2"
+sdk_version = "0.13.0"
+game_root = "../game"
+hook_sources = ["src"]
+
+[entrypoint]
+file_path = "../game/Default.xex"
+out_directory_path = "generated/default"
+includes = ["im2_board_entries.toml", "im2_config.toml"]
