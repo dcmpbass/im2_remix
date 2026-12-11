@@ -1,6 +1,12 @@
 {
   "files": [
     {
+      "bytes": 103,
+      "mode": "0644",
+      "path": "CHANGELOG.md",
+      "sha256": "9cc0a4109a17e6e20f868eafa79de781eeadab0ff6e1e858e6ee70f5187dcbce"
+    },
+    {
       "bytes": 1791,
       "mode": "0644",
       "path": "LICENSE",
@@ -13,10 +19,10 @@
       "sha256": "8b3df45f6475219dfac2b8bcf9549f2669b580123afb0a59d2d1330fe75841f9"
     },
     {
-      "bytes": 1559,
+      "bytes": 2390,
       "mode": "0644",
       "path": "README.md",
-      "sha256": "b4216ee063e7ba09c5ce31fd390d90b859d60abdae3a3d78dd6800437d0512d3"
+      "sha256": "7cdc1ebee1029541b8232adc7c54b4f3b4b54acd75367f175f93fb09cbcd85f0"
     },
     {
       "bytes": 4102,
@@ -67,10 +73,16 @@
       "sha256": "7634ef018112424773cf407b6cb6088f6c0dd5f9eded701cc1752d5164ebcdf6"
     },
     {
-      "bytes": 7990,
+      "bytes": 7663,
       "mode": "0755",
-      "path": "common/install_owned_disc_v1_09.sh",
-      "sha256": "6e63ce4e31fee1754a81f80c47969764e7254a7e5ef718992631d2cadd0f978c"
+      "path": "common/install_owned_disc_v1_10.sh",
+      "sha256": "0ec584671d86953cad468432917506e91134c510de5533bb3092d2fe07c1b996"
+    },
+    {
+      "bytes": 1239,
+      "mode": "0755",
+      "path": "common/launch_v1_01.sh",
+      "sha256": "2662f7a71b46d51a78b93e5e460f99298030601ff7835b5cdda9665a03f633aa"
     },
     {
       "bytes": 26430,
@@ -99,14 +111,26 @@
     {
       "bytes": 278,
       "mode": "0755",
-      "path": "im2_remix/installer/install_v1_10.sh",
-      "sha256": "649de7660c6bf4b59e9fbce2c6b47d8f5583023458de2309a8c13d702b28b399"
+      "path": "im2_remix/installer/install_v1_11.sh",
+      "sha256": "3c487ef74a953970d8e1a945bcbabf152d0bdcb4f65d2a6db2236865b1eb49f0"
     },
     {
       "bytes": 729,
       "mode": "0644",
       "path": "im2_remix/installer/override-sha256-v1.01.txt",
       "sha256": "7a047eca29af5d78c88b00178a02f11250cb132763cde75b7fbca7d3118e458b"
+    },
+    {
+      "bytes": 209,
+      "mode": "0644",
+      "path": "im2_remix/installer/presets/im2-performance-v1.00.toml",
+      "sha256": "a8a7f8507ac516b8c49bc6d28e57de547d57a19de1d4d55a91fdc3e57f92710c"
+    },
+    {
+      "bytes": 205,
+      "mode": "0644",
+      "path": "im2_remix/installer/presets/im2-quality-v1.00.toml",
+      "sha256": "eb09e472f8dfd92ef6554bfb5494a8a4b40843e8e686169fee2a81bf12fd7671"
     },
     {
       "bytes": 238,
@@ -217,10 +241,10 @@
     "exact_line_allows": [],
     "exception_lines": 0,
     "status": "clean",
-    "text_files": 35
+    "text_files": 39
   },
-  "source_commit_time": 1796428802,
-  "source_head": "96067d7eeaaca85a59a16cbc53513043a5c25e8a",
-  "toml_sha256": "0b7882ec411928b8fa305326023b5db748e4dff346f9b1bfc5b59e1570e1d2bd",
-  "tool_version": "v1.04"
+  "source_commit_time": 1796428803,
+  "source_head": "c769a1804db9515d2b956ba7b97348a3e5c77e73",
+  "toml_sha256": "fb6c103911f4019c85a365af5b3092e0e39bb1ab054e42794bc538155f668df6",
+  "tool_version": "v1.05"
 }
